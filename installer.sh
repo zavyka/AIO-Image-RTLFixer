@@ -171,8 +171,9 @@ else
 fi
 
 log "AIO Image RTLFixer installed successfully."
+log "Restarting receiver in 5 seconds..."
 
-echo
-echo "Please restart Enigma2 to activate the plugin."
-echo
+sleep 5
+reboot
+
 exit 0
