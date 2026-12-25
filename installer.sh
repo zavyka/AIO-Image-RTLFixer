@@ -171,9 +171,13 @@ else
 fi
 
 log "AIO Image RTLFixer installed successfully."
-log "Restarting receiver in 5 seconds..."
+log "Restarting Enigma2..."
 
-sleep 5
-reboot
+
+if command -v systemctl >/dev/null 2>&1; then
+    systemctl restart enigma2
+else
+    killall -9 enigma2
+fi
 
 exit 0
